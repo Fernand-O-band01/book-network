@@ -1,0 +1,22 @@
+.container{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+}
+
+.activate-message{
+    margin-bottom: 20px;
+    font-size: 18px;
+    color: #333;
+}
+
+.activate-error{
+    color: red;
+    margin-bottom: 20px;
+}
+
+button{
+    margin: 5px;
+}

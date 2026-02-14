@@ -1,0 +1,13 @@
+/* You can add global styles to this file, and also import other style files */
+@import "bootstrap/dist/css/bootstrap.min.css";
+
+.login-container {
+  display: flex;
+  width: 800px !important;
+  margin-top: 15%;
+  border-radius: 20px;
+
+}
+.cursor-pointer{
+  cursor: pointer;;
+}

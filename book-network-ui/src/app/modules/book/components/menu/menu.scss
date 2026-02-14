@@ -1,0 +1,13 @@
+li > a{
+    &:hover {
+        color: #52a0e0;
+        border-radius: 5px;
+        text-decoration: underline;
+    }
+
+    &.active {
+        color: #52a0e0;
+        border-radius: 5px;
+        text-decoration: underline;
+    }
+}

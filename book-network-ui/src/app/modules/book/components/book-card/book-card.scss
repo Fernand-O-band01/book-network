@@ -1,0 +1,14 @@
+div{
+    &.card{
+        max-height: 450px;
+        min-height: 450px;
+    }
+}
+i{
+    cursor: pointer;
+}
+
+i:hover{
+    transition: all 0.3s ease-in-out;
+    transform: scale(1.1);
+}
